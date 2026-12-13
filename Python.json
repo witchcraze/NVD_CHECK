@@ -8670,7 +8670,7 @@
                     "gh-issue68966": {
                         "ID": "gh-issue68966",
                         "url": "https://github.com/python/cpython/issues/68966",
-                        "date": "2022-10-06-15-45-57",
+                        "date": "2022-04-27-18-25-30",
                         "nonce": "gjS8zs",
                         "section": "Security"
                     }
@@ -8684,7 +8684,7 @@
                     "gh-issue68966": {
                         "ID": "gh-issue68966",
                         "url": "https://github.com/python/cpython/issues/68966",
-                        "date": "2022-04-25-21-33-48",
+                        "date": "2022-04-26-09-09-07",
                         "nonce": "roapI2",
                         "section": "Library"
                     }
@@ -8698,7 +8698,7 @@
                     "gh-issue68966": {
                         "ID": "gh-issue68966",
                         "url": "https://github.com/python/cpython/issues/68966",
-                        "date": "2022-07-08-16-44-11",
+                        "date": "2022-04-27-18-25-30",
                         "nonce": "gjS8zs",
                         "section": "Security"
                     }
@@ -8712,7 +8712,7 @@
                     "gh-issue68966": {
                         "ID": "gh-issue68966",
                         "url": "https://github.com/python/cpython/issues/68966",
-                        "date": "2022-10-19-23-48-46",
+                        "date": "2022-04-27-18-25-30",
                         "nonce": "gjS8zs",
                         "section": "Security"
                     }
@@ -16822,7 +16822,7 @@
                     "gh-issue95778": {
                         "ID": "gh-issue95778",
                         "url": "https://github.com/python/cpython/issues/95778",
-                        "date": "2022-09-22-14-35-02",
+                        "date": "2022-09-16-19-02-40",
                         "nonce": "cJmnst",
                         "section": "Core and Builtins"
                     }
@@ -16836,7 +16836,7 @@
                     "gh-issue95778": {
                         "ID": "gh-issue95778",
                         "url": "https://github.com/python/cpython/issues/95778",
-                        "date": "2022-09-22-14-35-02",
+                        "date": "2022-09-16-19-02-40",
                         "nonce": "cJmnst",
                         "section": "Core and Builtins"
                     }
@@ -16850,7 +16850,7 @@
                     "gh-issue95778": {
                         "ID": "gh-issue95778",
                         "url": "https://github.com/python/cpython/issues/95778",
-                        "date": "2022-09-22-14-35-02",
+                        "date": "2022-09-16-19-02-40",
                         "nonce": "cJmnst",
                         "section": "Core and Builtins"
                     }
@@ -16864,7 +16864,7 @@
                     "gh-issue95778": {
                         "ID": "gh-issue95778",
                         "url": "https://github.com/python/cpython/issues/95778",
-                        "date": "2022-09-16-16-54-35",
+                        "date": "2022-09-16-19-02-40",
                         "nonce": "cJmnst",
                         "section": "Core and Builtins"
                     }
@@ -16878,7 +16878,7 @@
                     "gh-issue95778": {
                         "ID": "gh-issue95778",
                         "url": "https://github.com/python/cpython/issues/95778",
-                        "date": "2022-09-05-19-20-44",
+                        "date": "2022-09-16-19-02-40",
                         "nonce": "cJmnst",
                         "section": "Core and Builtins"
                     }
@@ -16892,7 +16892,7 @@
                     "gh-issue95778": {
                         "ID": "gh-issue95778",
                         "url": "https://github.com/python/cpython/issues/95778",
-                        "date": "2022-09-13-12-06-46",
+                        "date": "2022-09-13-21-45-07",
                         "nonce": "Oll4_5",
                         "section": "Core and Builtins"
                     }
@@ -19856,7 +19856,7 @@
             },
             "3.16.0a1": {
                 "source": [
-                    "https://github.com/python/cpython/blob/main/Misc/NEWS.d/3.16.0a1.rst"
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a1.rst"
                 ],
                 "BTS": {
                     "gh-issue87451": {
@@ -20694,7 +20694,7 @@
                     "gh-issue97514": {
                         "ID": "gh-issue97514",
                         "url": "https://github.com/python/cpython/issues/97514",
-                        "date": "2024-11-27-22-56-48",
+                        "date": "2022-11-10-17-16-45",
                         "nonce": "kzA0zl",
                         "section": "Library"
                     }
@@ -20962,7 +20962,7 @@
                     "gh-issue98433": {
                         "ID": "gh-issue98433",
                         "url": "https://github.com/python/cpython/issues/98433",
-                        "date": "2022-10-26-21-04-23",
+                        "date": "2022-11-04-09-29-36",
                         "nonce": "l76c5G",
                         "section": "Security"
                     }
@@ -20976,7 +20976,7 @@
                     "gh-issue98433": {
                         "ID": "gh-issue98433",
                         "url": "https://github.com/python/cpython/issues/98433",
-                        "date": "2022-10-26-21-04-23",
+                        "date": "2022-11-04-09-29-36",
                         "nonce": "l76c5G",
                         "section": "Security"
                     }
@@ -20990,7 +20990,7 @@
                     "gh-issue98433": {
                         "ID": "gh-issue98433",
                         "url": "https://github.com/python/cpython/issues/98433",
-                        "date": "2022-10-26-21-04-23",
+                        "date": "2022-11-04-09-29-36",
                         "nonce": "l76c5G",
                         "section": "Security"
                     }
@@ -21004,7 +21004,7 @@
                     "gh-issue98433": {
                         "ID": "gh-issue98433",
                         "url": "https://github.com/python/cpython/issues/98433",
-                        "date": "2022-10-26-21-04-23",
+                        "date": "2022-11-04-09-29-36",
                         "nonce": "l76c5G",
                         "section": "Security"
                     }
@@ -21018,7 +21018,7 @@
                     "gh-issue98433": {
                         "ID": "gh-issue98433",
                         "url": "https://github.com/python/cpython/issues/98433",
-                        "date": "2022-10-26-21-04-23",
+                        "date": "2022-11-04-09-29-36",
                         "nonce": "l76c5G",
                         "section": "Security"
                     }
@@ -21032,7 +21032,7 @@
                     "gh-issue98433": {
                         "ID": "gh-issue98433",
                         "url": "https://github.com/python/cpython/issues/98433",
-                        "date": "2022-10-26-21-04-23",
+                        "date": "2022-11-04-09-29-36",
                         "nonce": "l76c5G",
                         "section": "Security"
                     }
@@ -21998,7 +21998,7 @@
                     "gh-issue102988": {
                         "ID": "gh-issue102988",
                         "url": "https://github.com/python/cpython/issues/102988",
-                        "date": "2023-03-07-21-46-29",
+                        "date": "2023-06-13-20-52-24",
                         "nonce": "Kei7Vf",
                         "section": "Security"
                     }
@@ -22012,7 +22012,7 @@
                     "gh-issue102988": {
                         "ID": "gh-issue102988",
                         "url": "https://github.com/python/cpython/issues/102988",
-                        "date": "2023-05-24-09-29-08",
+                        "date": "2023-06-13-20-52-24",
                         "nonce": "Kei7Vf",
                         "section": "Security"
                     }
@@ -22088,7 +22088,7 @@
                     "gh-issue105987": {
                         "ID": "gh-issue105987",
                         "url": "https://github.com/python/cpython/issues/105987",
-                        "date": "2023-06-21-19-04-27",
+                        "date": "2023-06-22-15-21-11",
                         "nonce": "T7Kzrb",
                         "section": "Library"
                     }
@@ -22102,7 +22102,7 @@
                     "gh-issue105987": {
                         "ID": "gh-issue105987",
                         "url": "https://github.com/python/cpython/issues/105987",
-                        "date": "2023-06-21-19-04-27",
+                        "date": "2023-06-22-15-21-11",
                         "nonce": "T7Kzrb",
                         "section": "Library"
                     }
@@ -22246,7 +22246,7 @@
                     "gh-issue108310": {
                         "ID": "gh-issue108310",
                         "url": "https://github.com/python/cpython/issues/108310",
-                        "date": "2024-02-01-14-35-05",
+                        "date": "2023-10-11-16-02-55",
                         "nonce": "URRe8Y",
                         "section": "Tests"
                     }
@@ -22290,7 +22290,7 @@
                     "gh-issue106242": {
                         "ID": "gh-issue106242",
                         "url": "https://github.com/python/cpython/issues/106242",
-                        "date": "2023-07-18-13-01-26",
+                        "date": "2023-08-22-00-36-57",
                         "nonce": "q24ITw",
                         "section": "Windows"
                     }
@@ -22304,7 +22304,7 @@
                     "gh-issue106242": {
                         "ID": "gh-issue106242",
                         "url": "https://github.com/python/cpython/issues/106242",
-                        "date": "2023-07-18-13-01-26",
+                        "date": "2023-08-22-00-36-57",
                         "nonce": "q24ITw",
                         "section": "Windows"
                     }
@@ -22318,7 +22318,7 @@
                     "gh-issue106242": {
                         "ID": "gh-issue106242",
                         "url": "https://github.com/python/cpython/issues/106242",
-                        "date": "2023-08-18-00-01-21",
+                        "date": "2023-08-22-00-36-57",
                         "nonce": "q24ITw",
                         "section": "Windows"
                     }
@@ -22384,7 +22384,7 @@
                     "gh-issue112334": {
                         "ID": "gh-issue112334",
                         "url": "https://github.com/python/cpython/issues/112334",
-                        "date": "2023-09-05-20-46-35",
+                        "date": "2023-12-04-15-56-11",
                         "nonce": "FFc9Ti",
                         "section": "Tests"
                     }
@@ -22548,7 +22548,7 @@
                     "gh-issue121285": {
                         "ID": "gh-issue121285",
                         "url": "https://github.com/python/cpython/issues/121285",
-                        "date": "2024-05-01-20-57-09",
+                        "date": "2024-07-02-13-39-20",
                         "nonce": "hrl-yI",
                         "section": "Security"
                     }
@@ -22562,7 +22562,7 @@
                     "gh-issue121285": {
                         "ID": "gh-issue121285",
                         "url": "https://github.com/python/cpython/issues/121285",
-                        "date": "2024-05-01-20-57-09",
+                        "date": "2024-07-02-13-39-20",
                         "nonce": "hrl-yI",
                         "section": "Security"
                     }
@@ -22576,7 +22576,7 @@
                     "gh-issue121285": {
                         "ID": "gh-issue121285",
                         "url": "https://github.com/python/cpython/issues/121285",
-                        "date": "2024-05-01-20-57-09",
+                        "date": "2024-07-02-13-39-20",
                         "nonce": "hrl-yI",
                         "section": "Security"
                     }
@@ -22590,7 +22590,7 @@
                     "gh-issue121285": {
                         "ID": "gh-issue121285",
                         "url": "https://github.com/python/cpython/issues/121285",
-                        "date": "2024-05-01-20-57-09",
+                        "date": "2024-07-02-13-39-20",
                         "nonce": "hrl-yI",
                         "section": "Security"
                     }
@@ -22604,7 +22604,7 @@
                     "gh-issue121285": {
                         "ID": "gh-issue121285",
                         "url": "https://github.com/python/cpython/issues/121285",
-                        "date": "2024-08-26-13-45-20",
+                        "date": "2024-07-02-13-39-20",
                         "nonce": "hrl-yI",
                         "section": "Security"
                     }
@@ -22618,7 +22618,7 @@
                     "gh-issue121285": {
                         "ID": "gh-issue121285",
                         "url": "https://github.com/python/cpython/issues/121285",
-                        "date": "2024-09-04-18-23-43",
+                        "date": "2024-07-02-13-39-20",
                         "nonce": "hrl-yI",
                         "section": "Security"
                     }
@@ -22632,7 +22632,7 @@
                     "gh-issue121285": {
                         "ID": "gh-issue121285",
                         "url": "https://github.com/python/cpython/issues/121285",
-                        "date": "2024-06-25-04-42-43",
+                        "date": "2024-07-02-13-39-20",
                         "nonce": "hrl-yI",
                         "section": "Security"
                     }
@@ -22796,7 +22796,7 @@
                     "gh-issue123067": {
                         "ID": "gh-issue123067",
                         "url": "https://github.com/python/cpython/issues/123067",
-                        "date": "2024-07-27-16-10-41",
+                        "date": "2024-08-16-19-13-21",
                         "nonce": "Nx9O4R",
                         "section": "Library"
                     }
@@ -22810,7 +22810,7 @@
                     "gh-issue123067": {
                         "ID": "gh-issue123067",
                         "url": "https://github.com/python/cpython/issues/123067",
-                        "date": "2024-07-27-16-10-41",
+                        "date": "2024-08-16-19-13-21",
                         "nonce": "Nx9O4R",
                         "section": "Library"
                     }
@@ -22824,7 +22824,7 @@
                     "gh-issue123067": {
                         "ID": "gh-issue123067",
                         "url": "https://github.com/python/cpython/issues/123067",
-                        "date": "2024-08-11-14-08-04",
+                        "date": "2024-08-16-19-13-21",
                         "nonce": "Nx9O4R",
                         "section": "Library"
                     }
@@ -22838,7 +22838,7 @@
                     "gh-issue123067": {
                         "ID": "gh-issue123067",
                         "url": "https://github.com/python/cpython/issues/123067",
-                        "date": "2024-08-11-14-08-04",
+                        "date": "2024-08-16-19-13-21",
                         "nonce": "Nx9O4R",
                         "section": "Library"
                     }
@@ -22852,7 +22852,7 @@
                     "gh-issue123067": {
                         "ID": "gh-issue123067",
                         "url": "https://github.com/python/cpython/issues/123067",
-                        "date": "2024-08-11-14-23-07",
+                        "date": "2024-08-16-19-13-21",
                         "nonce": "Nx9O4R",
                         "section": "Library"
                     }
@@ -22866,7 +22866,7 @@
                     "gh-issue123067": {
                         "ID": "gh-issue123067",
                         "url": "https://github.com/python/cpython/issues/123067",
-                        "date": "2024-08-14-10-41-11",
+                        "date": "2024-08-16-19-13-21",
                         "nonce": "Nx9O4R",
                         "section": "Library"
                     }
@@ -22880,7 +22880,7 @@
                     "gh-issue123067": {
                         "ID": "gh-issue123067",
                         "url": "https://github.com/python/cpython/issues/123067",
-                        "date": "2024-08-16-16-53-52",
+                        "date": "2024-08-16-19-13-21",
                         "nonce": "Nx9O4R",
                         "section": "Library"
                     }
@@ -22956,7 +22956,7 @@
                     "gh-issue124651": {
                         "ID": "gh-issue124651",
                         "url": "https://github.com/python/cpython/issues/124651",
-                        "date": "2023-04-26-09-54-25",
+                        "date": "2024-09-28-02-03-04",
                         "nonce": "bLBGtH",
                         "section": "Library"
                     }
@@ -22970,7 +22970,7 @@
                     "gh-issue124651": {
                         "ID": "gh-issue124651",
                         "url": "https://github.com/python/cpython/issues/124651",
-                        "date": "2023-04-26-09-54-25",
+                        "date": "2024-09-28-02-03-04",
                         "nonce": "bLBGtH",
                         "section": "Library"
                     }
@@ -22998,7 +22998,7 @@
                     "gh-issue124651": {
                         "ID": "gh-issue124651",
                         "url": "https://github.com/python/cpython/issues/124651",
-                        "date": "2024-09-26-13-43-39",
+                        "date": "2024-09-28-02-03-04",
                         "nonce": "bLBGtH",
                         "section": "Library"
                     }
@@ -23012,7 +23012,7 @@
                     "gh-issue124651": {
                         "ID": "gh-issue124651",
                         "url": "https://github.com/python/cpython/issues/124651",
-                        "date": "2024-09-27-15-16-04",
+                        "date": "2024-09-28-02-03-04",
                         "nonce": "bLBGtH",
                         "section": "Library"
                     }
@@ -23026,7 +23026,7 @@
                     "gh-issue124651": {
                         "ID": "gh-issue124651",
                         "url": "https://github.com/python/cpython/issues/124651",
-                        "date": "2024-09-27-15-42-55",
+                        "date": "2024-09-28-02-03-04",
                         "nonce": "bLBGtH",
                         "section": "Library"
                     }
@@ -23086,7 +23086,7 @@
                     "gh-issue142145": {
                         "ID": "gh-issue142145",
                         "url": "https://github.com/python/cpython/issues/142145",
-                        "date": "2025-08-15-23-08-44",
+                        "date": "2025-12-01-09-36-45",
                         "nonce": "tcAUhg",
                         "section": "Security"
                     }
@@ -23100,7 +23100,7 @@
                     "gh-issue142145": {
                         "ID": "gh-issue142145",
                         "url": "https://github.com/python/cpython/issues/142145",
-                        "date": "2025-08-15-23-08-44",
+                        "date": "2025-12-01-09-36-45",
                         "nonce": "tcAUhg",
                         "section": "Security"
                     }
@@ -23114,7 +23114,7 @@
                     "gh-issue142145": {
                         "ID": "gh-issue142145",
                         "url": "https://github.com/python/cpython/issues/142145",
-                        "date": "2025-08-15-23-08-44",
+                        "date": "2025-12-01-09-36-45",
                         "nonce": "tcAUhg",
                         "section": "Security"
                     }
@@ -23128,7 +23128,7 @@
                     "gh-issue142145": {
                         "ID": "gh-issue142145",
                         "url": "https://github.com/python/cpython/issues/142145",
-                        "date": "2024-05-23-11-47-48",
+                        "date": "2025-12-01-09-36-45",
                         "nonce": "tcAUhg",
                         "section": "Security"
                     }
@@ -23142,7 +23142,7 @@
                     "gh-issue142145": {
                         "ID": "gh-issue142145",
                         "url": "https://github.com/python/cpython/issues/142145",
-                        "date": "2024-05-23-11-44-41",
+                        "date": "2025-12-01-09-36-45",
                         "nonce": "tcAUhg",
                         "section": "Security"
                     }
@@ -23156,7 +23156,7 @@
                     "gh-issue142145": {
                         "ID": "gh-issue142145",
                         "url": "https://github.com/python/cpython/issues/142145",
-                        "date": "2025-11-13-22-31-56",
+                        "date": "2025-12-01-09-36-45",
                         "nonce": "tcAUhg",
                         "section": "Security"
                     }
@@ -23208,7 +23208,7 @@
                     "gh-issue125346": {
                         "ID": "gh-issue125346",
                         "url": "https://github.com/python/cpython/issues/125346",
-                        "date": "2025-10-27-00-13-04",
+                        "date": "2025-11-06-12-03-29",
                         "nonce": "7Gfpgw",
                         "section": "Library"
                     }
@@ -23308,7 +23308,7 @@
                     "gh-issue141707": {
                         "ID": "gh-issue141707",
                         "url": "https://github.com/python/cpython/issues/141707",
-                        "date": "2025-09-26-18-04-28",
+                        "date": "2025-11-18-06-35-53",
                         "nonce": "DBmQIy",
                         "section": "Library"
                     }
@@ -23322,7 +23322,7 @@
                     "gh-issue141707": {
                         "ID": "gh-issue141707",
                         "url": "https://github.com/python/cpython/issues/141707",
-                        "date": "2025-09-26-18-04-28",
+                        "date": "2025-11-18-06-35-53",
                         "nonce": "DBmQIy",
                         "section": "Library"
                     }
@@ -23336,7 +23336,7 @@
                     "gh-issue141707": {
                         "ID": "gh-issue141707",
                         "url": "https://github.com/python/cpython/issues/141707",
-                        "date": "2025-09-26-18-04-28",
+                        "date": "2025-11-18-06-35-53",
                         "nonce": "DBmQIy",
                         "section": "Library"
                     }
@@ -23350,7 +23350,7 @@
                     "gh-issue141707": {
                         "ID": "gh-issue141707",
                         "url": "https://github.com/python/cpython/issues/141707",
-                        "date": "2025-10-11-11-50-59",
+                        "date": "2025-11-18-06-35-53",
                         "nonce": "DBmQIy",
                         "section": "Library"
                     }
@@ -23364,7 +23364,7 @@
                     "gh-issue141707": {
                         "ID": "gh-issue141707",
                         "url": "https://github.com/python/cpython/issues/141707",
-                        "date": "2025-10-11-11-50-59",
+                        "date": "2025-11-18-06-35-53",
                         "nonce": "DBmQIy",
                         "section": "Library"
                     }
@@ -23378,7 +23378,7 @@
                     "gh-issue141707": {
                         "ID": "gh-issue141707",
                         "url": "https://github.com/python/cpython/issues/141707",
-                        "date": "2025-11-15-23-14-30",
+                        "date": "2025-11-18-06-35-53",
                         "nonce": "DBmQIy",
                         "section": "Library"
                     }
@@ -23462,7 +23462,7 @@
                     "gh-issue119451": {
                         "ID": "gh-issue119451",
                         "url": "https://github.com/python/cpython/issues/119451",
-                        "date": "2024-05-23-11-44-41",
+                        "date": "2024-05-23-11-47-48",
                         "nonce": "qkJe9-",
                         "section": "Security"
                     }
@@ -23476,7 +23476,7 @@
                     "gh-issue119451": {
                         "ID": "gh-issue119451",
                         "url": "https://github.com/python/cpython/issues/119451",
-                        "date": "2024-05-23-11-44-41",
+                        "date": "2024-05-23-11-47-48",
                         "nonce": "qkJe9-",
                         "section": "Security"
                     }
@@ -23490,7 +23490,7 @@
                     "gh-issue119451": {
                         "ID": "gh-issue119451",
                         "url": "https://github.com/python/cpython/issues/119451",
-                        "date": "2024-05-23-11-44-41",
+                        "date": "2024-05-23-11-47-48",
                         "nonce": "qkJe9-",
                         "section": "Security"
                     }
@@ -23504,7 +23504,7 @@
                     "gh-issue119451": {
                         "ID": "gh-issue119451",
                         "url": "https://github.com/python/cpython/issues/119451",
-                        "date": "2024-05-23-11-44-41",
+                        "date": "2024-05-23-11-47-48",
                         "nonce": "qkJe9-",
                         "section": "Security"
                     }
@@ -23518,7 +23518,7 @@
                     "gh-issue119451": {
                         "ID": "gh-issue119451",
                         "url": "https://github.com/python/cpython/issues/119451",
-                        "date": "2024-05-21-22-11-31",
+                        "date": "2024-05-23-11-47-48",
                         "nonce": "qkJe9-",
                         "section": "Security"
                     }
@@ -23532,7 +23532,7 @@
                     "gh-issue119451": {
                         "ID": "gh-issue119451",
                         "url": "https://github.com/python/cpython/issues/119451",
-                        "date": "2024-05-21-22-11-31",
+                        "date": "2024-05-23-11-47-48",
                         "nonce": "qkJe9-",
                         "section": "Security"
                     }
@@ -23592,7 +23592,7 @@
                     "gh-issue119342": {
                         "ID": "gh-issue119342",
                         "url": "https://github.com/python/cpython/issues/119342",
-                        "date": "2026-02-15-00-00-00",
+                        "date": "2024-05-21-22-11-31",
                         "nonce": "BTFj4Z",
                         "section": "Security"
                     }
@@ -23606,7 +23606,7 @@
                     "gh-issue119342": {
                         "ID": "gh-issue119342",
                         "url": "https://github.com/python/cpython/issues/119342",
-                        "date": "2026-02-15-00-00-00",
+                        "date": "2024-05-21-22-11-31",
                         "nonce": "BTFj4Z",
                         "section": "Security"
                     }
@@ -23620,7 +23620,7 @@
                     "gh-issue119342": {
                         "ID": "gh-issue119342",
                         "url": "https://github.com/python/cpython/issues/119342",
-                        "date": "2026-02-15-00-00-00",
+                        "date": "2024-05-21-22-11-31",
                         "nonce": "BTFj4Z",
                         "section": "Security"
                     }
@@ -23634,7 +23634,7 @@
                     "gh-issue119342": {
                         "ID": "gh-issue119342",
                         "url": "https://github.com/python/cpython/issues/119342",
-                        "date": "2025-11-29-04-20-44",
+                        "date": "2024-05-21-22-11-31",
                         "nonce": "BTFj4Z",
                         "section": "Security"
                     }
@@ -23648,7 +23648,7 @@
                     "gh-issue119342": {
                         "ID": "gh-issue119342",
                         "url": "https://github.com/python/cpython/issues/119342",
-                        "date": "2025-11-29-04-20-44",
+                        "date": "2024-05-21-22-11-31",
                         "nonce": "BTFj4Z",
                         "section": "Security"
                     }
@@ -23662,7 +23662,7 @@
                     "gh-issue119342": {
                         "ID": "gh-issue119342",
                         "url": "https://github.com/python/cpython/issues/119342",
-                        "date": "2025-12-16-11-55-55",
+                        "date": "2024-05-21-22-11-31",
                         "nonce": "BTFj4Z",
                         "section": "Security"
                     }
@@ -23722,7 +23722,7 @@
                     "gh-issue136065": {
                         "ID": "gh-issue136065",
                         "url": "https://github.com/python/cpython/issues/136065",
-                        "date": "2022-10-29-03-40-18",
+                        "date": "2025-05-30-22-33-27",
                         "nonce": "bu337o",
                         "section": "Security"
                     }
@@ -23736,7 +23736,7 @@
                     "gh-issue136065": {
                         "ID": "gh-issue136065",
                         "url": "https://github.com/python/cpython/issues/136065",
-                        "date": "2024-05-23-11-47-48",
+                        "date": "2025-05-30-22-33-27",
                         "nonce": "bu337o",
                         "section": "Security"
                     }
@@ -23750,7 +23750,7 @@
                     "gh-issue136065": {
                         "ID": "gh-issue136065",
                         "url": "https://github.com/python/cpython/issues/136065",
-                        "date": "2024-05-23-11-47-48",
+                        "date": "2025-05-30-22-33-27",
                         "nonce": "bu337o",
                         "section": "Security"
                     }
@@ -23764,7 +23764,7 @@
                     "gh-issue136065": {
                         "ID": "gh-issue136065",
                         "url": "https://github.com/python/cpython/issues/136065",
-                        "date": "2024-05-23-11-47-48",
+                        "date": "2025-05-30-22-33-27",
                         "nonce": "bu337o",
                         "section": "Security"
                     }
@@ -23778,7 +23778,7 @@
                     "gh-issue136065": {
                         "ID": "gh-issue136065",
                         "url": "https://github.com/python/cpython/issues/136065",
-                        "date": "2024-05-21-22-11-31",
+                        "date": "2025-05-30-22-33-27",
                         "nonce": "bu337o",
                         "section": "Security"
                     }
@@ -23792,7 +23792,7 @@
                     "gh-issue136065": {
                         "ID": "gh-issue136065",
                         "url": "https://github.com/python/cpython/issues/136065",
-                        "date": "2024-05-23-11-47-48",
+                        "date": "2025-05-30-22-33-27",
                         "nonce": "bu337o",
                         "section": "Security"
                     }
@@ -23806,7 +23806,7 @@
                     "gh-issue136065": {
                         "ID": "gh-issue136065",
                         "url": "https://github.com/python/cpython/issues/136065",
-                        "date": "2025-11-14-16-24-20",
+                        "date": "2025-05-30-22-33-27",
                         "nonce": "bu337o",
                         "section": "Security"
                     }
@@ -23962,7 +23962,7 @@
                     "gh-issue143927": {
                         "ID": "gh-issue143927",
                         "url": "https://github.com/python/cpython/issues/143927",
-                        "date": "2026-07-29-11-25-00",
+                        "date": "2026-01-16-11-58-19",
                         "nonce": "aviFeG",
                         "section": "Security"
                     }
@@ -23976,7 +23976,7 @@
                     "gh-issue143927": {
                         "ID": "gh-issue143927",
                         "url": "https://github.com/python/cpython/issues/143927",
-                        "date": "2026-07-29-11-25-00",
+                        "date": "2026-01-16-11-58-19",
                         "nonce": "aviFeG",
                         "section": "Security"
                     }
@@ -23990,7 +23990,7 @@
                     "gh-issue143927": {
                         "ID": "gh-issue143927",
                         "url": "https://github.com/python/cpython/issues/143927",
-                        "date": "2026-07-29-11-25-00",
+                        "date": "2026-01-16-11-58-19",
                         "nonce": "aviFeG",
                         "section": "Security"
                     }
@@ -24004,7 +24004,7 @@
                     "gh-issue143927": {
                         "ID": "gh-issue143927",
                         "url": "https://github.com/python/cpython/issues/143927",
-                        "date": "2026-01-16-11-41-06",
+                        "date": "2026-01-16-11-58-19",
                         "nonce": "aviFeG",
                         "section": "Security"
                     }
@@ -24018,7 +24018,7 @@
                     "gh-issue143927": {
                         "ID": "gh-issue143927",
                         "url": "https://github.com/python/cpython/issues/143927",
-                        "date": "2026-01-16-11-41-06",
+                        "date": "2026-01-16-11-58-19",
                         "nonce": "aviFeG",
                         "section": "Security"
                     }
@@ -24032,7 +24032,7 @@
                     "gh-issue143927": {
                         "ID": "gh-issue143927",
                         "url": "https://github.com/python/cpython/issues/143927",
-                        "date": "2026-07-08-13-23-11",
+                        "date": "2026-01-16-11-58-19",
                         "nonce": "aviFeG",
                         "section": "Security"
                     }
@@ -24040,13 +24040,13 @@
             },
             "3.16.0a1": {
                 "source": [
-                    "https://github.com/python/cpython/blob/main/Misc/NEWS.d/3.16.0a1.rst"
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a1.rst"
                 ],
                 "BTS": {
                     "gh-issue143927": {
                         "ID": "gh-issue143927",
                         "url": "https://github.com/python/cpython/issues/143927",
-                        "date": "2026-10-12-23-32-50",
+                        "date": "2026-01-16-11-58-19",
                         "nonce": "aviFeG",
                         "section": "Security"
                     }
@@ -24202,7 +24202,7 @@
                     "gh-issue153030": {
                         "ID": "gh-issue153030",
                         "url": "https://github.com/python/cpython/issues/153030",
-                        "date": "2026-06-30-13-24-13",
+                        "date": "2026-07-04-17-00-00",
                         "nonce": "RovkP6",
                         "section": "Security"
                     }
@@ -24216,7 +24216,7 @@
                     "gh-issue153030": {
                         "ID": "gh-issue153030",
                         "url": "https://github.com/python/cpython/issues/153030",
-                        "date": "2026-06-30-13-24-13",
+                        "date": "2026-07-04-17-00-00",
                         "nonce": "RovkP6",
                         "section": "Security"
                     }
@@ -24230,7 +24230,7 @@
                     "gh-issue153030": {
                         "ID": "gh-issue153030",
                         "url": "https://github.com/python/cpython/issues/153030",
-                        "date": "2026-06-30-13-24-13",
+                        "date": "2026-07-04-17-00-00",
                         "nonce": "RovkP6",
                         "section": "Security"
                     }
@@ -24244,7 +24244,7 @@
                     "gh-issue153030": {
                         "ID": "gh-issue153030",
                         "url": "https://github.com/python/cpython/issues/153030",
-                        "date": "2026-06-30-13-24-13",
+                        "date": "2026-07-04-17-00-00",
                         "nonce": "RovkP6",
                         "section": "Security"
                     }
@@ -24258,7 +24258,7 @@
                     "gh-issue153030": {
                         "ID": "gh-issue153030",
                         "url": "https://github.com/python/cpython/issues/153030",
-                        "date": "2026-06-30-13-24-13",
+                        "date": "2026-07-04-17-00-00",
                         "nonce": "RovkP6",
                         "section": "Security"
                     }
@@ -24272,7 +24272,7 @@
                     "gh-issue153030": {
                         "ID": "gh-issue153030",
                         "url": "https://github.com/python/cpython/issues/153030",
-                        "date": "2026-06-25-20-44-20",
+                        "date": "2026-07-04-17-00-00",
                         "nonce": "RovkP6",
                         "section": "Security"
                     }
@@ -24280,14 +24280,192 @@
             },
             "3.16.0a1": {
                 "source": [
-                    "https://github.com/python/cpython/blob/main/Misc/NEWS.d/3.16.0a1.rst"
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a1.rst"
                 ],
                 "BTS": {
                     "gh-issue153030": {
                         "ID": "gh-issue153030",
                         "url": "https://github.com/python/cpython/issues/153030",
-                        "date": "2026-06-30-13-24-13",
+                        "date": "2026-07-04-17-00-00",
                         "nonce": "RovkP6",
+                        "section": "Security"
+                    }
+                }
+            }
+        }
+    },
+    "CVE-2026-2297": {
+        "CVE-ID": "CVE-2026-2297",
+        "NVD": {
+            "Descriptions": "The import hook in CPython that handles legacy *.pyc files (SourcelessFileLoader) is incorrectly handled in FileLoader (a base class) and so does not use io.open_code() to read the .pyc files. sys.audit handlers for this audit event therefore do not fire.",
+            "Cvss2_BaseScore": 0,
+            "Cvss3_BaseScore": 5.5,
+            "Cvss2_VectorString": "",
+            "Cvss3_VectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+            "CPEs": [
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha6",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha6:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha5",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha5:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha4",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha4:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha3",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha3:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha2",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha2:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha1",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha1:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python",
+                    "FormattedString": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "3.10.21",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python",
+                    "FormattedString": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.11.0",
+                    "VersionEndExcluding": "3.11.16",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python",
+                    "FormattedString": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.13.0",
+                    "VersionEndExcluding": "3.13.13",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python",
+                    "FormattedString": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.14.0",
+                    "VersionEndExcluding": "3.14.4",
+                    "VersionEndIncluding": ""
+                }
+            ]
+        },
+        "Official": {
+            "3.10.21": {
+                "source": [
+                    "https://github.com/python/cpython/blob/3.10/Misc/NEWS.d/3.10.21.rst"
+                ],
+                "BTS": {
+                    "gh-issue145506": {
+                        "ID": "gh-issue145506",
+                        "url": "https://github.com/python/cpython/issues/145506",
+                        "date": "2026-03-04-18-59-17",
+                        "nonce": "6hwvEh",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.11.16": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.11.16/Misc/NEWS.d/3.11.16.rst"
+                ],
+                "BTS": {
+                    "gh-issue145506": {
+                        "ID": "gh-issue145506",
+                        "url": "https://github.com/python/cpython/issues/145506",
+                        "date": "2026-03-04-18-59-17",
+                        "nonce": "6hwvEh",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.12.14": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.12.14/Misc/NEWS.d/3.12.14.rst"
+                ],
+                "BTS": {
+                    "gh-issue145506": {
+                        "ID": "gh-issue145506",
+                        "url": "https://github.com/python/cpython/issues/145506",
+                        "date": "2026-03-04-18-59-17",
+                        "nonce": "6hwvEh",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.13.13": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.13.13/Misc/NEWS.d/3.13.13.rst"
+                ],
+                "BTS": {
+                    "gh-issue145506": {
+                        "ID": "gh-issue145506",
+                        "url": "https://github.com/python/cpython/issues/145506",
+                        "date": "2026-03-04-18-59-17",
+                        "nonce": "6hwvEh",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.14.4": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.14.4/Misc/NEWS.d/3.14.4.rst"
+                ],
+                "BTS": {
+                    "gh-issue145506": {
+                        "ID": "gh-issue145506",
+                        "url": "https://github.com/python/cpython/issues/145506",
+                        "date": "2026-03-04-18-59-17",
+                        "nonce": "6hwvEh",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.15.0a7": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.15.0a7/Misc/NEWS.d/3.15.0a7.rst"
+                ],
+                "BTS": {
+                    "gh-issue145506": {
+                        "ID": "gh-issue145506",
+                        "url": "https://github.com/python/cpython/issues/145506",
+                        "date": "2026-03-04-18-59-17",
+                        "nonce": "6hwvEh",
                         "section": "Security"
                     }
                 }
@@ -24386,7 +24564,7 @@
                     "gh-issue146581": {
                         "ID": "gh-issue146581",
                         "url": "https://github.com/python/cpython/issues/146581",
-                        "date": "2026-03-25-00-51-03",
+                        "date": "2026-03-29-12-51-33",
                         "nonce": "4vZfB0",
                         "section": "Security"
                     }
@@ -24400,7 +24578,7 @@
                     "gh-issue146581": {
                         "ID": "gh-issue146581",
                         "url": "https://github.com/python/cpython/issues/146581",
-                        "date": "2026-03-25-00-51-03",
+                        "date": "2026-03-29-12-51-33",
                         "nonce": "4vZfB0",
                         "section": "Security"
                     }
@@ -24414,7 +24592,7 @@
                     "gh-issue146581": {
                         "ID": "gh-issue146581",
                         "url": "https://github.com/python/cpython/issues/146581",
-                        "date": "2026-03-25-00-51-03",
+                        "date": "2026-03-29-12-51-33",
                         "nonce": "4vZfB0",
                         "section": "Security"
                     }
@@ -24428,7 +24606,7 @@
                     "gh-issue146581": {
                         "ID": "gh-issue146581",
                         "url": "https://github.com/python/cpython/issues/146581",
-                        "date": "2026-03-25-00-51-03",
+                        "date": "2026-03-29-12-51-33",
                         "nonce": "4vZfB0",
                         "section": "Security"
                     }
@@ -24442,7 +24620,7 @@
                     "gh-issue146581": {
                         "ID": "gh-issue146581",
                         "url": "https://github.com/python/cpython/issues/146581",
-                        "date": "2026-03-25-00-51-03",
+                        "date": "2026-03-29-12-51-33",
                         "nonce": "4vZfB0",
                         "section": "Security"
                     }
@@ -24456,7 +24634,7 @@
                     "gh-issue146581": {
                         "ID": "gh-issue146581",
                         "url": "https://github.com/python/cpython/issues/146581",
-                        "date": "2026-03-26-01-42-15",
+                        "date": "2026-03-29-12-51-33",
                         "nonce": "4vZfB0",
                         "section": "Security"
                     }
@@ -24584,7 +24762,7 @@
                     "gh-issue145599": {
                         "ID": "gh-issue145599",
                         "url": "https://github.com/python/cpython/issues/145599",
-                        "date": "2026-03-04-18-59-17",
+                        "date": "2026-03-06-17-03-38",
                         "nonce": "kchwZV",
                         "section": "Security"
                     }
@@ -24598,7 +24776,7 @@
                     "gh-issue145599": {
                         "ID": "gh-issue145599",
                         "url": "https://github.com/python/cpython/issues/145599",
-                        "date": "2026-03-04-18-59-17",
+                        "date": "2026-03-06-17-03-38",
                         "nonce": "kchwZV",
                         "section": "Security"
                     }
@@ -24612,7 +24790,7 @@
                     "gh-issue145599": {
                         "ID": "gh-issue145599",
                         "url": "https://github.com/python/cpython/issues/145599",
-                        "date": "2026-03-04-18-59-17",
+                        "date": "2026-03-06-17-03-38",
                         "nonce": "kchwZV",
                         "section": "Security"
                     }
@@ -24626,7 +24804,7 @@
                     "gh-issue145599": {
                         "ID": "gh-issue145599",
                         "url": "https://github.com/python/cpython/issues/145599",
-                        "date": "2026-01-16-12-04-49",
+                        "date": "2026-03-06-17-03-38",
                         "nonce": "kchwZV",
                         "section": "Security"
                     }
@@ -24762,7 +24940,7 @@
                     "gh-issue145986": {
                         "ID": "gh-issue145986",
                         "url": "https://github.com/python/cpython/issues/145986",
-                        "date": "2026-03-06-17-03-38",
+                        "date": "2026-03-14-17-31-39",
                         "nonce": "ifSSr8",
                         "section": "Security"
                     }
@@ -24776,7 +24954,7 @@
                     "gh-issue145986": {
                         "ID": "gh-issue145986",
                         "url": "https://github.com/python/cpython/issues/145986",
-                        "date": "2026-03-06-17-03-38",
+                        "date": "2026-03-14-17-31-39",
                         "nonce": "ifSSr8",
                         "section": "Security"
                     }
@@ -24790,7 +24968,7 @@
                     "gh-issue145986": {
                         "ID": "gh-issue145986",
                         "url": "https://github.com/python/cpython/issues/145986",
-                        "date": "2026-03-06-17-03-38",
+                        "date": "2026-03-14-17-31-39",
                         "nonce": "ifSSr8",
                         "section": "Security"
                     }
@@ -24804,7 +24982,7 @@
                     "gh-issue145986": {
                         "ID": "gh-issue145986",
                         "url": "https://github.com/python/cpython/issues/145986",
-                        "date": "2026-03-06-17-03-38",
+                        "date": "2026-03-14-17-31-39",
                         "nonce": "ifSSr8",
                         "section": "Security"
                     }
@@ -24840,7 +25018,7 @@
                     "gh-issue151987": {
                         "ID": "gh-issue151987",
                         "url": "https://github.com/python/cpython/issues/151987",
-                        "date": "2026-06-23-13-28-16",
+                        "date": "2026-06-23-14-19-30",
                         "nonce": "8mNIMf",
                         "section": "Security"
                     }
@@ -24854,7 +25032,7 @@
                     "gh-issue151987": {
                         "ID": "gh-issue151987",
                         "url": "https://github.com/python/cpython/issues/151987",
-                        "date": "2026-06-23-13-28-16",
+                        "date": "2026-06-23-14-19-30",
                         "nonce": "8mNIMf",
                         "section": "Security"
                     }
@@ -24868,7 +25046,7 @@
                     "gh-issue151987": {
                         "ID": "gh-issue151987",
                         "url": "https://github.com/python/cpython/issues/151987",
-                        "date": "2026-06-23-13-28-16",
+                        "date": "2026-06-23-14-19-30",
                         "nonce": "8mNIMf",
                         "section": "Security"
                     }
@@ -24882,7 +25060,7 @@
                     "gh-issue151987": {
                         "ID": "gh-issue151987",
                         "url": "https://github.com/python/cpython/issues/151987",
-                        "date": "2026-06-23-13-28-16",
+                        "date": "2026-06-23-14-19-30",
                         "nonce": "8mNIMf",
                         "section": "Security"
                     }
@@ -24896,7 +25074,7 @@
                     "gh-issue151987": {
                         "ID": "gh-issue151987",
                         "url": "https://github.com/python/cpython/issues/151987",
-                        "date": "2026-06-23-13-28-16",
+                        "date": "2026-06-23-14-19-30",
                         "nonce": "8mNIMf",
                         "section": "Security"
                     }
@@ -24910,7 +25088,7 @@
                     "gh-issue151987": {
                         "ID": "gh-issue151987",
                         "url": "https://github.com/python/cpython/issues/151987",
-                        "date": "2026-06-23-13-28-16",
+                        "date": "2026-06-23-14-19-30",
                         "nonce": "8mNIMf",
                         "section": "Security"
                     }
@@ -24918,13 +25096,13 @@
             },
             "3.16.0a1": {
                 "source": [
-                    "https://github.com/python/cpython/blob/main/Misc/NEWS.d/3.16.0a1.rst"
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a1.rst"
                 ],
                 "BTS": {
                     "gh-issue151987": {
                         "ID": "gh-issue151987",
                         "url": "https://github.com/python/cpython/issues/151987",
-                        "date": "2026-06-23-13-28-16",
+                        "date": "2026-06-23-14-19-30",
                         "nonce": "8mNIMf",
                         "section": "Security"
                     }
@@ -25024,7 +25202,7 @@
                     "gh-issue143930": {
                         "ID": "gh-issue143930",
                         "url": "https://github.com/python/cpython/issues/143930",
-                        "date": "2026-01-16-11-58-19",
+                        "date": "2026-01-16-12-04-49",
                         "nonce": "zYC5x3",
                         "section": "Security"
                     }
@@ -25038,7 +25216,7 @@
                     "gh-issue143930": {
                         "ID": "gh-issue143930",
                         "url": "https://github.com/python/cpython/issues/143930",
-                        "date": "2026-01-16-11-58-19",
+                        "date": "2026-01-16-12-04-49",
                         "nonce": "zYC5x3",
                         "section": "Security"
                     }
@@ -25052,7 +25230,7 @@
                     "gh-issue143930": {
                         "ID": "gh-issue143930",
                         "url": "https://github.com/python/cpython/issues/143930",
-                        "date": "2026-01-16-11-58-19",
+                        "date": "2026-01-16-12-04-49",
                         "nonce": "zYC5x3",
                         "section": "Security"
                     }
@@ -25066,7 +25244,7 @@
                     "gh-issue143930": {
                         "ID": "gh-issue143930",
                         "url": "https://github.com/python/cpython/issues/143930",
-                        "date": "2026-04-07-01-04-00",
+                        "date": "2026-01-16-12-04-49",
                         "nonce": "zYC5x3",
                         "section": "Security"
                     }
@@ -25080,7 +25258,7 @@
                     "gh-issue143930": {
                         "ID": "gh-issue143930",
                         "url": "https://github.com/python/cpython/issues/143930",
-                        "date": "2026-04-06-11-15-46",
+                        "date": "2026-01-16-12-04-49",
                         "nonce": "zYC5x3",
                         "section": "Security"
                     }
@@ -25094,8 +25272,386 @@
                     "gh-issue143930": {
                         "ID": "gh-issue143930",
                         "url": "https://github.com/python/cpython/issues/143930",
-                        "date": "2026-04-06-11-15-46",
+                        "date": "2026-01-16-12-04-49",
                         "nonce": "zYC5x3",
+                        "section": "Security"
+                    }
+                }
+            }
+        }
+    },
+    "CVE-2026-4786": {
+        "CVE-ID": "CVE-2026-4786",
+        "NVD": {
+            "Descriptions": "Mitgation of\u00a0CVE-2026-4519 was incomplete. If the URL contained \"%action\" the mitigation could be bypassed for certain browser types the \"webbrowser.open()\" API could have commands injected into the underlying shell. See\u00a0CVE-2026-4519 for details.",
+            "Cvss2_BaseScore": 0,
+            "Cvss3_BaseScore": 7.1,
+            "Cvss2_VectorString": "",
+            "Cvss3_VectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+            "CPEs": [
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_update_services_for_sap_solutions:8.8",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_update_services_for_sap_solutions:8.8:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_tus:8.8",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_tus:8.8:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_server_update_services_for_sap_solutions:8.6",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_server_update_services_for_sap_solutions:8.6:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_server_tus:8.6",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_server_tus:8.6:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_for_update_services_for_sap_solutions:9.2",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_for_update_services_for_sap_solutions:9.2:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_eus:9.6",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_eus:9.6:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_eus:8.4",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_eus:8.4:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_eus:10.0",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_eus:10.0:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_els:7.0::~~~~x64~",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_els:7.0:*:*:*:*:*:x64:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_ai:3.3",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_ai:3.3:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_ai:3.0",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_ai:3.0:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux:9.0",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux:9.0:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux:8.0",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux:8.0:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux:7.0",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux:7.0:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux:6.0",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux:6.0:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux:10.0",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux:10.0:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:redhat:update_infrastructure",
+                    "FormattedString": "cpe:2.3:a:redhat:update_infrastructure:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "5.0",
+                    "VersionEndExcluding": "5.2",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:redhat:openshift_container_platform",
+                    "FormattedString": "cpe:2.3:a:redhat:openshift_container_platform:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "4.10",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": "4.12.103"
+                },
+                {
+                    "URI": "cpe:/a:redhat:openshift_ai",
+                    "FormattedString": "cpe:2.3:a:redhat:openshift_ai:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.4",
+                    "VersionEndExcluding": "3.4.3",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:redhat:hardened_images:-",
+                    "FormattedString": "cpe:2.3:a:redhat:hardened_images:-:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:redhat:ai_inference_server",
+                    "FormattedString": "cpe:2.3:a:redhat:ai_inference_server:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.2.0",
+                    "VersionEndExcluding": "3.2.2",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:redhat:ai_inference_server",
+                    "FormattedString": "cpe:2.3:a:redhat:ai_inference_server:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.3.0",
+                    "VersionEndExcluding": "3.3.5",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha8",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha8:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha7",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha7:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha6",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha6:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha5",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha5:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha4",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha4:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha3",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha3:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha2",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha2:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha1",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha1:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python",
+                    "FormattedString": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "3.10.21",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python",
+                    "FormattedString": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.11.0",
+                    "VersionEndExcluding": "3.11.16",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python",
+                    "FormattedString": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.12.0",
+                    "VersionEndExcluding": "3.12.14",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python",
+                    "FormattedString": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.13.0",
+                    "VersionEndExcluding": "3.13.14",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python",
+                    "FormattedString": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.14.0",
+                    "VersionEndExcluding": "3.14.5",
+                    "VersionEndIncluding": ""
+                }
+            ]
+        },
+        "Official": {
+            "3.10.21": {
+                "source": [
+                    "https://github.com/python/cpython/blob/3.10/Misc/NEWS.d/3.10.21.rst"
+                ],
+                "BTS": {
+                    "gh-issue148169": {
+                        "ID": "gh-issue148169",
+                        "url": "https://github.com/python/cpython/issues/148169",
+                        "date": "2026-03-31-09-15-51",
+                        "nonce": "EZJzz2",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.11.16": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.11.16/Misc/NEWS.d/3.11.16.rst"
+                ],
+                "BTS": {
+                    "gh-issue148169": {
+                        "ID": "gh-issue148169",
+                        "url": "https://github.com/python/cpython/issues/148169",
+                        "date": "2026-03-31-09-15-51",
+                        "nonce": "EZJzz2",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.12.14": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.12.14/Misc/NEWS.d/3.12.14.rst"
+                ],
+                "BTS": {
+                    "gh-issue148169": {
+                        "ID": "gh-issue148169",
+                        "url": "https://github.com/python/cpython/issues/148169",
+                        "date": "2026-03-31-09-15-51",
+                        "nonce": "EZJzz2",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.13.14": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.13.15/Misc/NEWS.d/3.13.14.rst"
+                ],
+                "BTS": {
+                    "gh-issue148169": {
+                        "ID": "gh-issue148169",
+                        "url": "https://github.com/python/cpython/issues/148169",
+                        "date": "2026-03-31-09-15-51",
+                        "nonce": "EZJzz2",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.14.5rc1": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.14.5rc1/Misc/NEWS.d/3.14.5rc1.rst"
+                ],
+                "BTS": {
+                    "gh-issue148169": {
+                        "ID": "gh-issue148169",
+                        "url": "https://github.com/python/cpython/issues/148169",
+                        "date": "2026-03-31-09-15-51",
+                        "nonce": "EZJzz2",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.15.0b1": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.15.0rc2/Misc/NEWS.d/3.15.0b1.rst"
+                ],
+                "BTS": {
+                    "gh-issue148169": {
+                        "ID": "gh-issue148169",
+                        "url": "https://github.com/python/cpython/issues/148169",
+                        "date": "2026-03-31-09-15-51",
+                        "nonce": "EZJzz2",
                         "section": "Security"
                     }
                 }
@@ -25202,7 +25758,7 @@
                     "gh-issue90309": {
                         "ID": "gh-issue90309",
                         "url": "https://github.com/python/cpython/issues/90309",
-                        "date": "2026-04-20-15-31-37",
+                        "date": "2026-04-21-13-46-30",
                         "nonce": "srvj9q",
                         "section": "Security"
                     }
@@ -25216,7 +25772,7 @@
                     "gh-issue90309": {
                         "ID": "gh-issue90309",
                         "url": "https://github.com/python/cpython/issues/90309",
-                        "date": "2026-04-20-15-31-37",
+                        "date": "2026-04-21-13-46-30",
                         "nonce": "srvj9q",
                         "section": "Security"
                     }
@@ -25230,8 +25786,386 @@
                     "gh-issue90309": {
                         "ID": "gh-issue90309",
                         "url": "https://github.com/python/cpython/issues/90309",
-                        "date": "2026-04-20-15-31-37",
+                        "date": "2026-04-21-13-46-30",
                         "nonce": "srvj9q",
+                        "section": "Security"
+                    }
+                }
+            }
+        }
+    },
+    "CVE-2026-6100": {
+        "CVE-ID": "CVE-2026-6100",
+        "NVD": {
+            "Descriptions": "Use-after-free (UAF) was possible in the `lzma.LZMADecompressor`, `bz2.BZ2Decompressor`, and `gzip.GzipFile` when a memory allocation fails with a `MemoryError` and the decompression instance is re-used. This scenario can be triggered if the process is under memory pressure. The fix cleans up the dangling pointer in this specific error condition.\n\nThe vulnerability is only present if the program re-uses decompressor instances across multiple decompression calls even after a `MemoryError` is raised during decompression. Using the helper functions to one-shot decompress data such as `lzma.decompress()`, `bz2.decompress()`, `gzip.decompress()`, and `zlib.decompress()` are not affected as a new decompressor instance is used per call. If the decompressor instance is not re-used after an error condition, this usage is similarly not vulnerable.",
+            "Cvss2_BaseScore": 0,
+            "Cvss3_BaseScore": 8.1,
+            "Cvss2_VectorString": "",
+            "Cvss3_VectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "CPEs": [
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_update_services_for_sap_solutions:8.8",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_update_services_for_sap_solutions:8.8:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_tus:8.8",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_tus:8.8:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_server_update_services_for_sap_solutions:8.6",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_server_update_services_for_sap_solutions:8.6:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_server_tus:8.6",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_server_tus:8.6:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_for_update_services_for_sap_solutions:9.2",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_for_update_services_for_sap_solutions:9.2:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_eus:9.6",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_eus:9.6:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_eus:8.4",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_eus:8.4:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_eus:10.0",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_eus:10.0:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_els:7.0::~~~~x64~",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_els:7.0:*:*:*:*:*:x64:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_ai:3.3",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_ai:3.3:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux_ai:3.0",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux_ai:3.0:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux:9.0",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux:9.0:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux:8.0",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux:8.0:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux:7.0",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux:7.0:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux:6.0",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux:6.0:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/o:redhat:enterprise_linux:10.0",
+                    "FormattedString": "cpe:2.3:o:redhat:enterprise_linux:10.0:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:redhat:update_infrastructure",
+                    "FormattedString": "cpe:2.3:a:redhat:update_infrastructure:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "5.0",
+                    "VersionEndExcluding": "5.2",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:redhat:openshift_container_platform",
+                    "FormattedString": "cpe:2.3:a:redhat:openshift_container_platform:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "4.10",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": "4.12.103"
+                },
+                {
+                    "URI": "cpe:/a:redhat:openshift_ai",
+                    "FormattedString": "cpe:2.3:a:redhat:openshift_ai:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.4",
+                    "VersionEndExcluding": "3.4.3",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:redhat:hardened_images:-",
+                    "FormattedString": "cpe:2.3:a:redhat:hardened_images:-:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:redhat:ai_inference_server",
+                    "FormattedString": "cpe:2.3:a:redhat:ai_inference_server:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.2.0",
+                    "VersionEndExcluding": "3.2.2",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:redhat:ai_inference_server",
+                    "FormattedString": "cpe:2.3:a:redhat:ai_inference_server:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.3.0",
+                    "VersionEndExcluding": "3.3.5",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha8",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha8:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha7",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha7:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha6",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha6:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha5",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha5:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha4",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha4:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha3",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha3:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha2",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha2:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python:3.15.0:alpha1",
+                    "FormattedString": "cpe:2.3:a:python:python:3.15.0:alpha1:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python",
+                    "FormattedString": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "",
+                    "VersionEndExcluding": "3.10.21",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python",
+                    "FormattedString": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.11.0",
+                    "VersionEndExcluding": "3.11.16",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python",
+                    "FormattedString": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.12.0",
+                    "VersionEndExcluding": "3.12.14",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python",
+                    "FormattedString": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.13.0",
+                    "VersionEndExcluding": "3.13.14",
+                    "VersionEndIncluding": ""
+                },
+                {
+                    "URI": "cpe:/a:python:python",
+                    "FormattedString": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
+                    "VersionStartExcluding": "",
+                    "VersionStartIncluding": "3.14.0",
+                    "VersionEndExcluding": "3.14.5",
+                    "VersionEndIncluding": ""
+                }
+            ]
+        },
+        "Official": {
+            "3.10.21": {
+                "source": [
+                    "https://github.com/python/cpython/blob/3.10/Misc/NEWS.d/3.10.21.rst"
+                ],
+                "BTS": {
+                    "gh-issue148395": {
+                        "ID": "gh-issue148395",
+                        "url": "https://github.com/python/cpython/issues/148395",
+                        "date": "2026-04-10-16-28-21",
+                        "nonce": "kfzm0G",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.11.16": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.11.16/Misc/NEWS.d/3.11.16.rst"
+                ],
+                "BTS": {
+                    "gh-issue148395": {
+                        "ID": "gh-issue148395",
+                        "url": "https://github.com/python/cpython/issues/148395",
+                        "date": "2026-04-10-16-28-21",
+                        "nonce": "kfzm0G",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.12.14": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.12.14/Misc/NEWS.d/3.12.14.rst"
+                ],
+                "BTS": {
+                    "gh-issue148395": {
+                        "ID": "gh-issue148395",
+                        "url": "https://github.com/python/cpython/issues/148395",
+                        "date": "2026-04-10-16-28-21",
+                        "nonce": "kfzm0G",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.13.14": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.13.15/Misc/NEWS.d/3.13.14.rst"
+                ],
+                "BTS": {
+                    "gh-issue148395": {
+                        "ID": "gh-issue148395",
+                        "url": "https://github.com/python/cpython/issues/148395",
+                        "date": "2026-04-10-16-28-21",
+                        "nonce": "kfzm0G",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.14.5rc1": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.14.5rc1/Misc/NEWS.d/3.14.5rc1.rst"
+                ],
+                "BTS": {
+                    "gh-issue148395": {
+                        "ID": "gh-issue148395",
+                        "url": "https://github.com/python/cpython/issues/148395",
+                        "date": "2026-04-10-16-28-21",
+                        "nonce": "kfzm0G",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.15.0b1": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.15.0rc2/Misc/NEWS.d/3.15.0b1.rst"
+                ],
+                "BTS": {
+                    "gh-issue148395": {
+                        "ID": "gh-issue148395",
+                        "url": "https://github.com/python/cpython/issues/148395",
+                        "date": "2026-04-10-16-28-21",
+                        "nonce": "kfzm0G",
                         "section": "Security"
                     }
                 }
@@ -25346,7 +26280,7 @@
                     "gh-issue149018": {
                         "ID": "gh-issue149018",
                         "url": "https://github.com/python/cpython/issues/149018",
-                        "date": "2026-09-08-13-06-29",
+                        "date": "2026-04-26-19-30-45",
                         "nonce": "a9SqWb",
                         "section": "Security"
                     }
@@ -25360,7 +26294,7 @@
                     "gh-issue149018": {
                         "ID": "gh-issue149018",
                         "url": "https://github.com/python/cpython/issues/149018",
-                        "date": "2026-04-26-17-49-58",
+                        "date": "2026-04-26-19-30-45",
                         "nonce": "a9SqWb",
                         "section": "Security"
                     }
@@ -25374,7 +26308,7 @@
                     "gh-issue149018": {
                         "ID": "gh-issue149018",
                         "url": "https://github.com/python/cpython/issues/149018",
-                        "date": "2026-04-26-17-49-58",
+                        "date": "2026-04-26-19-30-45",
                         "nonce": "a9SqWb",
                         "section": "Security"
                     }
@@ -25388,7 +26322,7 @@
                     "gh-issue149018": {
                         "ID": "gh-issue149018",
                         "url": "https://github.com/python/cpython/issues/149018",
-                        "date": "2026-04-26-17-49-58",
+                        "date": "2026-04-26-19-30-45",
                         "nonce": "a9SqWb",
                         "section": "Security"
                     }
@@ -25402,7 +26336,7 @@
                     "gh-issue149018": {
                         "ID": "gh-issue149018",
                         "url": "https://github.com/python/cpython/issues/149018",
-                        "date": "2026-06-09-12-24-35",
+                        "date": "2026-04-26-19-30-45",
                         "nonce": "a9SqWb",
                         "section": "Security"
                     }
@@ -25416,7 +26350,7 @@
                     "gh-issue149018": {
                         "ID": "gh-issue149018",
                         "url": "https://github.com/python/cpython/issues/149018",
-                        "date": "2026-05-25-16-00-22",
+                        "date": "2026-04-26-19-30-45",
                         "nonce": "a9SqWb",
                         "section": "Security"
                     }
@@ -25424,13 +26358,13 @@
             },
             "3.16.0a1": {
                 "source": [
-                    "https://github.com/python/cpython/blob/main/Misc/NEWS.d/3.16.0a1.rst"
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a1.rst"
                 ],
                 "BTS": {
                     "gh-issue149018": {
                         "ID": "gh-issue149018",
                         "url": "https://github.com/python/cpython/issues/149018",
-                        "date": "2026-01-16-11-58-19",
+                        "date": "2026-04-26-19-30-45",
                         "nonce": "a9SqWb",
                         "section": "Security"
                     }
@@ -26718,7 +27652,7 @@
                     "gh-issue115399": {
                         "ID": "gh-issue115399",
                         "url": "https://github.com/python/cpython/issues/115399",
-                        "date": "2024-02-12-00-33-01",
+                        "date": "2024-02-13-15-14-39",
                         "nonce": "xT-scP",
                         "section": "Security"
                     }
@@ -26801,7 +27735,7 @@
                     "gh-issue118486": {
                         "ID": "gh-issue118486",
                         "url": "https://github.com/python/cpython/issues/118486",
-                        "date": "2024-03-27-13-50-02",
+                        "date": "2024-05-01-20-57-09",
                         "nonce": "K44KJG",
                         "section": "Security"
                     }
@@ -26815,7 +27749,7 @@
                     "gh-issue118486": {
                         "ID": "gh-issue118486",
                         "url": "https://github.com/python/cpython/issues/118486",
-                        "date": "2024-04-29-13-53-25",
+                        "date": "2024-05-01-20-57-09",
                         "nonce": "K44KJG",
                         "section": "Windows"
                     }
@@ -26829,7 +27763,7 @@
                     "gh-issue118486": {
                         "ID": "gh-issue118486",
                         "url": "https://github.com/python/cpython/issues/118486",
-                        "date": "2024-06-03-13-25-04",
+                        "date": "2024-05-01-20-57-09",
                         "nonce": "K44KJG",
                         "section": "Security"
                     }
@@ -26843,7 +27777,7 @@
                     "gh-issue118486": {
                         "ID": "gh-issue118486",
                         "url": "https://github.com/python/cpython/issues/118486",
-                        "date": "2024-10-14-04-44-12",
+                        "date": "2024-05-01-20-57-09",
                         "nonce": "K44KJG",
                         "section": "Security"
                     }
@@ -26925,7 +27859,7 @@
                     "gh-issue151558": {
                         "ID": "gh-issue151558",
                         "url": "https://github.com/python/cpython/issues/151558",
-                        "date": "2026-05-30-09-36-20",
+                        "date": "2026-06-10-13-08-19",
                         "nonce": "mL74i2",
                         "section": "Security"
                     }
@@ -26939,7 +27873,7 @@
                     "gh-issue151558": {
                         "ID": "gh-issue151558",
                         "url": "https://github.com/python/cpython/issues/151558",
-                        "date": "2026-05-30-00-00-00",
+                        "date": "2026-06-10-13-08-19",
                         "nonce": "mL74i2",
                         "section": "Security"
                     }
@@ -26953,7 +27887,7 @@
                     "gh-issue151558": {
                         "ID": "gh-issue151558",
                         "url": "https://github.com/python/cpython/issues/151558",
-                        "date": "2026-05-30-00-00-00",
+                        "date": "2026-06-10-13-08-19",
                         "nonce": "mL74i2",
                         "section": "Security"
                     }
@@ -26967,7 +27901,7 @@
                     "gh-issue151558": {
                         "ID": "gh-issue151558",
                         "url": "https://github.com/python/cpython/issues/151558",
-                        "date": "2026-05-30-00-00-00",
+                        "date": "2026-06-10-13-08-19",
                         "nonce": "mL74i2",
                         "section": "Security"
                     }
@@ -26975,13 +27909,13 @@
             },
             "3.16.0a1": {
                 "source": [
-                    "https://github.com/python/cpython/blob/main/Misc/NEWS.d/3.16.0a1.rst"
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a1.rst"
                 ],
                 "BTS": {
                     "gh-issue151558": {
                         "ID": "gh-issue151558",
                         "url": "https://github.com/python/cpython/issues/151558",
-                        "date": "2026-05-30-09-36-20",
+                        "date": "2026-06-10-13-08-19",
                         "nonce": "mL74i2",
                         "section": "Security"
                     }
@@ -27045,7 +27979,7 @@
                     "gh-issue149698": {
                         "ID": "gh-issue149698",
                         "url": "https://github.com/python/cpython/issues/149698",
-                        "date": "2026-05-10-18-05-32",
+                        "date": "2026-05-11-21-15-07",
                         "nonce": "OudOcW",
                         "section": "Security"
                     }
@@ -27059,7 +27993,7 @@
                     "gh-issue149698": {
                         "ID": "gh-issue149698",
                         "url": "https://github.com/python/cpython/issues/149698",
-                        "date": "2026-05-10-18-05-32",
+                        "date": "2026-05-11-21-15-07",
                         "nonce": "OudOcW",
                         "section": "Security"
                     }
@@ -27073,7 +28007,7 @@
                     "gh-issue149698": {
                         "ID": "gh-issue149698",
                         "url": "https://github.com/python/cpython/issues/149698",
-                        "date": "2026-05-10-18-05-32",
+                        "date": "2026-05-11-21-15-07",
                         "nonce": "OudOcW",
                         "section": "Security"
                     }
@@ -27087,7 +28021,7 @@
                     "gh-issue149698": {
                         "ID": "gh-issue149698",
                         "url": "https://github.com/python/cpython/issues/149698",
-                        "date": "2026-05-10-18-05-32",
+                        "date": "2026-05-11-21-15-07",
                         "nonce": "OudOcW",
                         "section": "Security"
                     }
@@ -27095,111 +28029,14 @@
             },
             "3.16.0a1": {
                 "source": [
-                    "https://github.com/python/cpython/blob/main/Misc/NEWS.d/3.16.0a1.rst"
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a1.rst"
                 ],
                 "BTS": {
                     "gh-issue149698": {
                         "ID": "gh-issue149698",
                         "url": "https://github.com/python/cpython/issues/149698",
-                        "date": "2026-05-10-18-05-32",
+                        "date": "2026-05-11-21-15-07",
                         "nonce": "OudOcW",
-                        "section": "Security"
-                    }
-                }
-            }
-        }
-    },
-    "CVE-2026-2297": {
-        "CVE-ID": "CVE-2026-2297",
-        "NVD": {
-            "Descriptions": "The import hook in CPython that handles legacy *.pyc files (SourcelessFileLoader) is incorrectly handled in FileLoader (a base class) and so does not use io.open_code() to read the .pyc files. sys.audit handlers for this audit event therefore do not fire.",
-            "Cvss2_BaseScore": 0,
-            "Cvss3_BaseScore": 0,
-            "Cvss2_VectorString": "",
-            "Cvss3_VectorString": "",
-            "CPEs": []
-        },
-        "Official": {
-            "3.10.21": {
-                "source": [
-                    "https://github.com/python/cpython/blob/3.10/Misc/NEWS.d/3.10.21.rst"
-                ],
-                "BTS": {
-                    "gh-issue145506": {
-                        "ID": "gh-issue145506",
-                        "url": "https://github.com/python/cpython/issues/145506",
-                        "date": "2026-03-04-18-59-17",
-                        "nonce": "6hwvEh",
-                        "section": "Security"
-                    }
-                }
-            },
-            "3.11.16": {
-                "source": [
-                    "https://github.com/python/cpython/blob/v3.11.16/Misc/NEWS.d/3.11.16.rst"
-                ],
-                "BTS": {
-                    "gh-issue145506": {
-                        "ID": "gh-issue145506",
-                        "url": "https://github.com/python/cpython/issues/145506",
-                        "date": "2026-03-04-18-59-17",
-                        "nonce": "6hwvEh",
-                        "section": "Security"
-                    }
-                }
-            },
-            "3.12.14": {
-                "source": [
-                    "https://github.com/python/cpython/blob/v3.12.14/Misc/NEWS.d/3.12.14.rst"
-                ],
-                "BTS": {
-                    "gh-issue145506": {
-                        "ID": "gh-issue145506",
-                        "url": "https://github.com/python/cpython/issues/145506",
-                        "date": "2026-01-31-21-56-54",
-                        "nonce": "6hwvEh",
-                        "section": "Security"
-                    }
-                }
-            },
-            "3.13.13": {
-                "source": [
-                    "https://github.com/python/cpython/blob/v3.13.13/Misc/NEWS.d/3.13.13.rst"
-                ],
-                "BTS": {
-                    "gh-issue145506": {
-                        "ID": "gh-issue145506",
-                        "url": "https://github.com/python/cpython/issues/145506",
-                        "date": "2026-01-31-21-56-54",
-                        "nonce": "6hwvEh",
-                        "section": "Security"
-                    }
-                }
-            },
-            "3.14.4": {
-                "source": [
-                    "https://github.com/python/cpython/blob/v3.14.4/Misc/NEWS.d/3.14.4.rst"
-                ],
-                "BTS": {
-                    "gh-issue145506": {
-                        "ID": "gh-issue145506",
-                        "url": "https://github.com/python/cpython/issues/145506",
-                        "date": "2026-01-31-21-56-54",
-                        "nonce": "6hwvEh",
-                        "section": "Security"
-                    }
-                }
-            },
-            "3.15.0a7": {
-                "source": [
-                    "https://github.com/python/cpython/blob/v3.15.0a7/Misc/NEWS.d/3.15.0a7.rst"
-                ],
-                "BTS": {
-                    "gh-issue145506": {
-                        "ID": "gh-issue145506",
-                        "url": "https://github.com/python/cpython/issues/145506",
-                        "date": "2026-01-31-21-56-54",
-                        "nonce": "6hwvEh",
                         "section": "Security"
                     }
                 }
@@ -27253,7 +28090,7 @@
                     "gh-issue156293": {
                         "ID": "gh-issue156293",
                         "url": "https://github.com/python/cpython/issues/156293",
-                        "date": "2026-08-06-11-43-20",
+                        "date": "2026-08-10-12-00-00",
                         "nonce": "sNIcbk",
                         "section": "Security"
                     }
@@ -27267,7 +28104,7 @@
                     "gh-issue156293": {
                         "ID": "gh-issue156293",
                         "url": "https://github.com/python/cpython/issues/156293",
-                        "date": "2026-08-06-11-43-20",
+                        "date": "2026-08-10-12-00-00",
                         "nonce": "sNIcbk",
                         "section": "Security"
                     }
@@ -27281,7 +28118,7 @@
                     "gh-issue156293": {
                         "ID": "gh-issue156293",
                         "url": "https://github.com/python/cpython/issues/156293",
-                        "date": "2026-08-06-11-43-20",
+                        "date": "2026-08-10-12-00-00",
                         "nonce": "sNIcbk",
                         "section": "Security"
                     }
@@ -27295,7 +28132,7 @@
                     "gh-issue156293": {
                         "ID": "gh-issue156293",
                         "url": "https://github.com/python/cpython/issues/156293",
-                        "date": "2026-10-01-20-00-00",
+                        "date": "2026-08-10-12-00-00",
                         "nonce": "sNIcbk",
                         "section": "Security"
                     }
@@ -27303,13 +28140,13 @@
             },
             "3.16.0a1": {
                 "source": [
-                    "https://github.com/python/cpython/blob/main/Misc/NEWS.d/3.16.0a1.rst"
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a1.rst"
                 ],
                 "BTS": {
                     "gh-issue156293": {
                         "ID": "gh-issue156293",
                         "url": "https://github.com/python/cpython/issues/156293",
-                        "date": "2026-08-06-11-43-20",
+                        "date": "2026-08-10-12-00-00",
                         "nonce": "sNIcbk",
                         "section": "Security"
                     }
@@ -27364,7 +28201,7 @@
                     "gh-issue155694": {
                         "ID": "gh-issue155694",
                         "url": "https://github.com/python/cpython/issues/155694",
-                        "date": "2026-09-08-13-06-29",
+                        "date": "2026-07-31-16-20-17",
                         "nonce": "SsxlKG",
                         "section": "Security"
                     }
@@ -27378,7 +28215,7 @@
                     "gh-issue155694": {
                         "ID": "gh-issue155694",
                         "url": "https://github.com/python/cpython/issues/155694",
-                        "date": "2026-09-25-22-15-54",
+                        "date": "2026-07-31-16-20-17",
                         "nonce": "SsxlKG",
                         "section": "Security"
                     }
@@ -27392,7 +28229,7 @@
                     "gh-issue155694": {
                         "ID": "gh-issue155694",
                         "url": "https://github.com/python/cpython/issues/155694",
-                        "date": "2026-09-28-18-58-27",
+                        "date": "2026-07-31-16-20-17",
                         "nonce": "SsxlKG",
                         "section": "Security"
                     }
@@ -27406,7 +28243,7 @@
                     "gh-issue155694": {
                         "ID": "gh-issue155694",
                         "url": "https://github.com/python/cpython/issues/155694",
-                        "date": "2026-08-26-10-00-00",
+                        "date": "2026-07-31-16-20-17",
                         "nonce": "SsxlKG",
                         "section": "Security"
                     }
@@ -27414,13 +28251,13 @@
             },
             "3.16.0a1": {
                 "source": [
-                    "https://github.com/python/cpython/blob/main/Misc/NEWS.d/3.16.0a1.rst"
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a1.rst"
                 ],
                 "BTS": {
                     "gh-issue155694": {
                         "ID": "gh-issue155694",
                         "url": "https://github.com/python/cpython/issues/155694",
-                        "date": "2026-07-04-17-00-00",
+                        "date": "2026-07-31-16-20-17",
                         "nonce": "SsxlKG",
                         "section": "Security"
                     }
@@ -27733,7 +28570,7 @@
                     "gh-issue155558": {
                         "ID": "gh-issue155558",
                         "url": "https://github.com/python/cpython/issues/155558",
-                        "date": "2026-07-04-17-00-00",
+                        "date": "2026-08-11-15-24-21",
                         "nonce": "yDsXZC",
                         "section": "Security"
                     }
@@ -27757,11 +28594,11 @@
                     "https://github.com/python/cpython/blob/v3.11.18/Misc/NEWS.d/3.11.18.rst"
                 ],
                 "BTS": {
-                    "gh-issue160300": {
-                        "ID": "gh-issue160300",
-                        "url": "https://github.com/python/cpython/issues/160300",
-                        "date": "2026-10-22-08-04-33",
-                        "nonce": "q7Zk2B",
+                    "gh-issue160097": {
+                        "ID": "gh-issue160097",
+                        "url": "https://github.com/python/cpython/issues/160097",
+                        "date": "2026-10-21-19-58-53",
+                        "nonce": "-opfAL",
                         "section": "Security"
                     }
                 }
@@ -27771,11 +28608,11 @@
                     "https://github.com/python/cpython/blob/v3.12.16/Misc/NEWS.d/3.12.16.rst"
                 ],
                 "BTS": {
-                    "gh-issue160300": {
-                        "ID": "gh-issue160300",
-                        "url": "https://github.com/python/cpython/issues/160300",
-                        "date": "2026-10-22-08-04-33",
-                        "nonce": "q7Zk2B",
+                    "gh-issue160097": {
+                        "ID": "gh-issue160097",
+                        "url": "https://github.com/python/cpython/issues/160097",
+                        "date": "2026-10-21-19-58-53",
+                        "nonce": "-opfAL",
                         "section": "Security"
                     }
                 }
@@ -27785,11 +28622,11 @@
                     "https://github.com/python/cpython/blob/v3.13.18/Misc/NEWS.d/3.13.18.rst"
                 ],
                 "BTS": {
-                    "gh-issue160300": {
-                        "ID": "gh-issue160300",
-                        "url": "https://github.com/python/cpython/issues/160300",
-                        "date": "2026-10-22-08-04-33",
-                        "nonce": "q7Zk2B",
+                    "gh-issue160097": {
+                        "ID": "gh-issue160097",
+                        "url": "https://github.com/python/cpython/issues/160097",
+                        "date": "2026-10-21-19-58-53",
+                        "nonce": "-opfAL",
                         "section": "Security"
                     }
                 }
@@ -27799,11 +28636,11 @@
                     "https://github.com/python/cpython/blob/v3.14.10/Misc/NEWS.d/3.14.10.rst"
                 ],
                 "BTS": {
-                    "gh-issue160300": {
-                        "ID": "gh-issue160300",
-                        "url": "https://github.com/python/cpython/issues/160300",
-                        "date": "2026-10-22-08-04-33",
-                        "nonce": "q7Zk2B",
+                    "gh-issue160097": {
+                        "ID": "gh-issue160097",
+                        "url": "https://github.com/python/cpython/issues/160097",
+                        "date": "2026-10-21-19-58-53",
+                        "nonce": "-opfAL",
                         "section": "Security"
                     }
                 }
@@ -27813,11 +28650,25 @@
                     "https://github.com/python/cpython/blob/v3.15.2/Misc/NEWS.d/3.15.2.rst"
                 ],
                 "BTS": {
-                    "gh-issue160300": {
-                        "ID": "gh-issue160300",
-                        "url": "https://github.com/python/cpython/issues/160300",
-                        "date": "2026-10-22-08-04-33",
-                        "nonce": "q7Zk2B",
+                    "gh-issue160097": {
+                        "ID": "gh-issue160097",
+                        "url": "https://github.com/python/cpython/issues/160097",
+                        "date": "2026-10-21-19-58-53",
+                        "nonce": "-opfAL",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.16.0a2": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a2.rst"
+                ],
+                "BTS": {
+                    "gh-issue160097": {
+                        "ID": "gh-issue160097",
+                        "url": "https://github.com/python/cpython/issues/160097",
+                        "date": "2026-10-21-19-58-53",
+                        "nonce": "-opfAL",
                         "section": "Security"
                     }
                 }
@@ -27840,11 +28691,11 @@
                     "https://github.com/python/cpython/blob/v3.11.18/Misc/NEWS.d/3.11.18.rst"
                 ],
                 "BTS": {
-                    "gh-issue160097": {
-                        "ID": "gh-issue160097",
-                        "url": "https://github.com/python/cpython/issues/160097",
-                        "date": "2026-10-21-19-58-53",
-                        "nonce": "-opfAL",
+                    "gh-issue160040": {
+                        "ID": "gh-issue160040",
+                        "url": "https://github.com/python/cpython/issues/160040",
+                        "date": "2026-10-21-16-55-07",
+                        "nonce": "9PjFjC",
                         "section": "Security"
                     }
                 }
@@ -27854,11 +28705,11 @@
                     "https://github.com/python/cpython/blob/v3.12.16/Misc/NEWS.d/3.12.16.rst"
                 ],
                 "BTS": {
-                    "gh-issue160097": {
-                        "ID": "gh-issue160097",
-                        "url": "https://github.com/python/cpython/issues/160097",
-                        "date": "2026-10-21-19-58-53",
-                        "nonce": "-opfAL",
+                    "gh-issue160040": {
+                        "ID": "gh-issue160040",
+                        "url": "https://github.com/python/cpython/issues/160040",
+                        "date": "2026-10-21-16-55-07",
+                        "nonce": "9PjFjC",
                         "section": "Security"
                     }
                 }
@@ -27868,11 +28719,11 @@
                     "https://github.com/python/cpython/blob/v3.13.18/Misc/NEWS.d/3.13.18.rst"
                 ],
                 "BTS": {
-                    "gh-issue160097": {
-                        "ID": "gh-issue160097",
-                        "url": "https://github.com/python/cpython/issues/160097",
-                        "date": "2026-10-21-19-58-53",
-                        "nonce": "-opfAL",
+                    "gh-issue160040": {
+                        "ID": "gh-issue160040",
+                        "url": "https://github.com/python/cpython/issues/160040",
+                        "date": "2026-10-21-16-55-07",
+                        "nonce": "9PjFjC",
                         "section": "Security"
                     }
                 }
@@ -27882,11 +28733,11 @@
                     "https://github.com/python/cpython/blob/v3.14.10/Misc/NEWS.d/3.14.10.rst"
                 ],
                 "BTS": {
-                    "gh-issue160097": {
-                        "ID": "gh-issue160097",
-                        "url": "https://github.com/python/cpython/issues/160097",
-                        "date": "2026-10-21-19-58-53",
-                        "nonce": "-opfAL",
+                    "gh-issue160040": {
+                        "ID": "gh-issue160040",
+                        "url": "https://github.com/python/cpython/issues/160040",
+                        "date": "2026-10-21-16-55-07",
+                        "nonce": "9PjFjC",
                         "section": "Security"
                     }
                 }
@@ -27896,11 +28747,340 @@
                     "https://github.com/python/cpython/blob/v3.15.2/Misc/NEWS.d/3.15.2.rst"
                 ],
                 "BTS": {
-                    "gh-issue160097": {
-                        "ID": "gh-issue160097",
-                        "url": "https://github.com/python/cpython/issues/160097",
-                        "date": "2026-10-21-19-58-53",
-                        "nonce": "-opfAL",
+                    "gh-issue160040": {
+                        "ID": "gh-issue160040",
+                        "url": "https://github.com/python/cpython/issues/160040",
+                        "date": "2026-10-21-16-55-07",
+                        "nonce": "9PjFjC",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.16.0a2": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a2.rst"
+                ],
+                "BTS": {
+                    "gh-issue160040": {
+                        "ID": "gh-issue160040",
+                        "url": "https://github.com/python/cpython/issues/160040",
+                        "date": "2026-10-21-16-55-07",
+                        "nonce": "9PjFjC",
+                        "section": "Security"
+                    }
+                }
+            }
+        }
+    },
+    "CVE-2026-16052": {
+        "CVE-ID": "CVE-2026-16052",
+        "NVD": {
+            "Descriptions": "The http.cookies.Morsel class allows separator semicolons in attribute\nvalues\nand includes them verbatim in all output formats. An attacker who can\ncontrol\nthese values could use this to relax the cookie's Domain or SameSite\nrestrictions.",
+            "Cvss2_BaseScore": 0,
+            "Cvss3_BaseScore": 0,
+            "Cvss2_VectorString": "",
+            "Cvss3_VectorString": "",
+            "CPEs": []
+        },
+        "Official": {
+            "3.14.11": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.14.11/Misc/NEWS.d/3.14.11.rst"
+                ],
+                "BTS": {
+                    "gh-issue161707": {
+                        "ID": "gh-issue161707",
+                        "url": "https://github.com/python/cpython/issues/161707",
+                        "date": "2026-11-09-17-19-29",
+                        "nonce": "xWzwqQ",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.15.3": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.15.3/Misc/NEWS.d/3.15.3.rst"
+                ],
+                "BTS": {
+                    "gh-issue161707": {
+                        "ID": "gh-issue161707",
+                        "url": "https://github.com/python/cpython/issues/161707",
+                        "date": "2026-11-09-17-19-29",
+                        "nonce": "xWzwqQ",
+                        "section": "Security"
+                    }
+                }
+            }
+        }
+    },
+    "CVE-2026-115791": {
+        "CVE-ID": "CVE-2026-115791",
+        "NVD": {
+            "Descriptions": "When tarfile or zipfile command line interface (CLI) is used to\n\ndecompress an archive, a Python script shadowing the stdlib can be\n\ncreated. Then if an error occurs during decompressing the next file,\n\nthe newly created Python script is executed. This is especially true\n\nif the created Python is called traceback.py. The problem is that\n\nPython adds the current directory to sys.path when python -m MODULE is\n\nrun, and the archive is also decompressed in the current directory.\n\n\n\nThe fix removes sys.path[0] in gzip, tarfile and zipfile command line\n\ninterface to prevent shadowing standard library modules from extracted\n\nfiles.",
+            "Cvss2_BaseScore": 0,
+            "Cvss3_BaseScore": 0,
+            "Cvss2_VectorString": "",
+            "Cvss3_VectorString": "",
+            "CPEs": []
+        },
+        "Official": {
+            "3.14.11": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.14.11/Misc/NEWS.d/3.14.11.rst"
+                ],
+                "BTS": {
+                    "gh-issue161705": {
+                        "ID": "gh-issue161705",
+                        "url": "https://github.com/python/cpython/issues/161705",
+                        "date": "2026-11-07-15-56-47",
+                        "nonce": "OjDK2d",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.15.3": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.15.3/Misc/NEWS.d/3.15.3.rst"
+                ],
+                "BTS": {
+                    "gh-issue161705": {
+                        "ID": "gh-issue161705",
+                        "url": "https://github.com/python/cpython/issues/161705",
+                        "date": "2026-11-07-15-56-47",
+                        "nonce": "OjDK2d",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.16.0a2": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a2.rst"
+                ],
+                "BTS": {
+                    "gh-issue161705": {
+                        "ID": "gh-issue161705",
+                        "url": "https://github.com/python/cpython/issues/161705",
+                        "date": "2026-11-07-15-56-47",
+                        "nonce": "OjDK2d",
+                        "section": "Security"
+                    }
+                }
+            }
+        }
+    },
+    "CVE-2026-124249": {
+        "CVE-ID": "CVE-2026-124249",
+        "NVD": {
+            "Descriptions": "http.cookiejar.CookieJar deleted a stored cookie when a response carried an\nalready expired Set-Cookie header for it, using the Domain and Path\nattributes from the header without consulting the cookie policy. A server\ncould therefore delete cookies belonging to other domains from a shared\ncookie jar, such as the one used by urllib's HTTPCookieProcessor. The fix\nconsults the cookie policy before an expired cookie may delete an existing\none, as required by RFC 6265 section 5.3.",
+            "Cvss2_BaseScore": 0,
+            "Cvss3_BaseScore": 0,
+            "Cvss2_VectorString": "",
+            "Cvss3_VectorString": "",
+            "CPEs": []
+        },
+        "Official": {
+            "3.14.11": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.14.11/Misc/NEWS.d/3.14.11.rst"
+                ],
+                "BTS": {
+                    "gh-issue161569": {
+                        "ID": "gh-issue161569",
+                        "url": "https://github.com/python/cpython/issues/161569",
+                        "date": "2026-11-07-01-43-49",
+                        "nonce": "cookiej",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.15.3": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.15.3/Misc/NEWS.d/3.15.3.rst"
+                ],
+                "BTS": {
+                    "gh-issue161569": {
+                        "ID": "gh-issue161569",
+                        "url": "https://github.com/python/cpython/issues/161569",
+                        "date": "2026-11-07-01-43-49",
+                        "nonce": "cookiej",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.16.0a2": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a2.rst"
+                ],
+                "BTS": {
+                    "gh-issue161569": {
+                        "ID": "gh-issue161569",
+                        "url": "https://github.com/python/cpython/issues/161569",
+                        "date": "2026-11-07-01-43-49",
+                        "nonce": "cookiej",
+                        "section": "Security"
+                    }
+                }
+            }
+        }
+    },
+    "CVE-2026-119170": {
+        "CVE-ID": "CVE-2026-119170",
+        "NVD": {
+            "Descriptions": "There was a regression in how FIPS algorithms were enforced for the hashlib module. Only users that are using OpenSSL in FIPS mode are affected. Only Python 3.14.10 is affected, all other Python versions are unaffected.",
+            "Cvss2_BaseScore": 0,
+            "Cvss3_BaseScore": 0,
+            "Cvss2_VectorString": "",
+            "Cvss3_VectorString": "",
+            "CPEs": []
+        },
+        "Official": {
+            "3.14.11": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.14.11/Misc/NEWS.d/3.14.11.rst"
+                ],
+                "BTS": {
+                    "gh-issue160923": {
+                        "ID": "gh-issue160923",
+                        "url": "https://github.com/python/cpython/issues/160923",
+                        "date": "2026-10-29-15-49-06",
+                        "nonce": "gCRiZ3",
+                        "section": "Security"
+                    }
+                }
+            }
+        }
+    },
+    "CVE-2026-116566": {
+        "CVE-ID": "CVE-2026-116566",
+        "NVD": {
+            "Descriptions": "socket.getaddrinfo() previously accepted null bytes within *host* and *port* parameters which can cause the values to be silently truncated.",
+            "Cvss2_BaseScore": 0,
+            "Cvss3_BaseScore": 0,
+            "Cvss2_VectorString": "",
+            "Cvss3_VectorString": "",
+            "CPEs": []
+        },
+        "Official": {
+            "3.14.11": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.14.11/Misc/NEWS.d/3.14.11.rst"
+                ],
+                "BTS": {
+                    "gh-issue160898": {
+                        "ID": "gh-issue160898",
+                        "url": "https://github.com/python/cpython/issues/160898",
+                        "date": "2026-10-27-16-25-40",
+                        "nonce": "epi53X",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.15.3": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.15.3/Misc/NEWS.d/3.15.3.rst"
+                ],
+                "BTS": {
+                    "gh-issue160898": {
+                        "ID": "gh-issue160898",
+                        "url": "https://github.com/python/cpython/issues/160898",
+                        "date": "2026-10-27-16-25-40",
+                        "nonce": "epi53X",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.16.0a2": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a2.rst"
+                ],
+                "BTS": {
+                    "gh-issue160898": {
+                        "ID": "gh-issue160898",
+                        "url": "https://github.com/python/cpython/issues/160898",
+                        "date": "2026-10-27-16-25-40",
+                        "nonce": "epi53X",
+                        "section": "Security"
+                    }
+                }
+            }
+        }
+    },
+    "CVE-2026-115559": {
+        "CVE-ID": "CVE-2026-115559",
+        "NVD": {
+            "Descriptions": "IMAP4.starttls() wraps the socket in TLS but leaves self._readbuf, imaplib's own read-ahead buffer, untouched. Any plaintext bytes that arrived in the same recv() as the tagged OK to STARTTLS are returned by readline() after the handshake, so the client treats them as the first responses on the protected channel. A network attacker who cannot break TLS can append forged lines after the server's OK, let the handshake complete with the real server and a valid certificate, and have the client accept the forged CAPABILITY and the forged tagged completion of the next command. This is the STARTTLS command/response injection class of CVE-2011-0411.",
+            "Cvss2_BaseScore": 0,
+            "Cvss3_BaseScore": 0,
+            "Cvss2_VectorString": "",
+            "Cvss3_VectorString": "",
+            "CPEs": []
+        },
+        "Official": {
+            "3.14.11": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.14.11/Misc/NEWS.d/3.14.11.rst"
+                ],
+                "BTS": {
+                    "gh-issue160369": {
+                        "ID": "gh-issue160369",
+                        "url": "https://github.com/python/cpython/issues/160369",
+                        "date": "2026-10-22-21-59-39",
+                        "nonce": "imapTLS",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.15.3": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.15.3/Misc/NEWS.d/3.15.3.rst"
+                ],
+                "BTS": {
+                    "gh-issue160369": {
+                        "ID": "gh-issue160369",
+                        "url": "https://github.com/python/cpython/issues/160369",
+                        "date": "2026-10-22-21-59-39",
+                        "nonce": "imapTLS",
+                        "section": "Security"
+                    }
+                }
+            },
+            "3.16.0a2": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a2.rst"
+                ],
+                "BTS": {
+                    "gh-issue160369": {
+                        "ID": "gh-issue160369",
+                        "url": "https://github.com/python/cpython/issues/160369",
+                        "date": "2026-10-22-21-59-39",
+                        "nonce": "imapTLS",
+                        "section": "Security"
+                    }
+                }
+            }
+        }
+    },
+    "CVE-2026-19552": {
+        "CVE-ID": "CVE-2026-19552",
+        "NVD": {
+            "Descriptions": "When ca_certs parameter was supplied to ssl.get_server_certificate() function, the identity of the certificate is not checked.",
+            "Cvss2_BaseScore": 0,
+            "Cvss3_BaseScore": 0,
+            "Cvss2_VectorString": "",
+            "Cvss3_VectorString": "",
+            "CPEs": []
+        },
+        "Official": {
+            "3.16.0a2": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.16.0a2/Misc/NEWS.d/3.16.0a2.rst"
+                ],
+                "BTS": {
+                    "gh-issue161503": {
+                        "ID": "gh-issue161503",
+                        "url": "https://github.com/python/cpython/issues/161503",
+                        "date": "2026-11-06-16-22-47",
+                        "nonce": "FkIl87",
                         "section": "Security"
                     }
                 }
