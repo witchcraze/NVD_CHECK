@@ -28810,6 +28810,20 @@
                         "section": "Security"
                     }
                 }
+            },
+            "3.16.0a3": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.16.0a3/Misc/NEWS.d/3.16.0a3.rst"
+                ],
+                "BTS": {
+                    "gh-issue161707": {
+                        "ID": "gh-issue161707",
+                        "url": "https://github.com/python/cpython/issues/161707",
+                        "date": "2026-11-09-17-19-29",
+                        "nonce": "xWzwqQ",
+                        "section": "Security"
+                    }
+                }
             }
         }
     },
@@ -29081,6 +29095,33 @@
                         "url": "https://github.com/python/cpython/issues/161503",
                         "date": "2026-11-06-16-22-47",
                         "nonce": "FkIl87",
+                        "section": "Security"
+                    }
+                }
+            }
+        }
+    },
+    "CVE-2026-147483": {
+        "CVE-ID": "CVE-2026-147483",
+        "NVD": {
+            "Descriptions": "When http.client parsed a server response with multiple Content-Length headers, it arbitrarily chose one to accept. This could enable response splitting attacks if the client is behind a proxy or similarly deployed.",
+            "Cvss2_BaseScore": 0,
+            "Cvss3_BaseScore": 0,
+            "Cvss2_VectorString": "",
+            "Cvss3_VectorString": "",
+            "CPEs": []
+        },
+        "Official": {
+            "3.16.0a3": {
+                "source": [
+                    "https://github.com/python/cpython/blob/v3.16.0a3/Misc/NEWS.d/3.16.0a3.rst"
+                ],
+                "BTS": {
+                    "gh-issue163335": {
+                        "ID": "gh-issue163335",
+                        "url": "https://github.com/python/cpython/issues/163335",
+                        "date": "2026-12-08-11-51-54",
+                        "nonce": "7H3QMu",
                         "section": "Security"
                     }
                 }

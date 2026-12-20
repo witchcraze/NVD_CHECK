@@ -1,4 +1,162 @@
 {
+    "CVE-2026-151236": {
+        "CVE-ID": "CVE-2026-151236",
+        "NVD": {
+            "Descriptions": "A **numeric truncation error** has been found in the _talloc_realloc_array function in talloc.c of the array allocator in the **libtalloc** library package. The element count is stored in a 32-bit value before the library checks it against its size limit. On a 64-bit system a count above 4GB is reduced to its low 32 bits. The check sees the small value, the call succeeds, and the caller receives a much smaller buffer than it requested. A network attacker or user can cause a program to pass an element count taken from the network into this function and then write that original count. The write goes past the end of the short buffer. The calling process crashes and stays down until it is started again.",
+            "Cvss2_BaseScore": 0,
+            "Cvss3_BaseScore": 8.1,
+            "Cvss2_VectorString": "",
+            "Cvss3_VectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "CPEs": []
+        },
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-151236.html"
+                ]
+            }
+        }
+    },
+    "CVE-2026-135115": {
+        "CVE-ID": "CVE-2026-135115",
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-135115.html"
+                ]
+            }
+        }
+    },
+    "CVE-2026-125632": {
+        "CVE-ID": "CVE-2026-125632",
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-125632.html"
+                ]
+            }
+        }
+    },
+    "CVE-2026-125636": {
+        "CVE-ID": "CVE-2026-125636",
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-125636.html"
+                ]
+            }
+        }
+    },
+    "CVE-2026-135112": {
+        "CVE-ID": "CVE-2026-135112",
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-135112.html"
+                ]
+            }
+        }
+    },
+    "CVE-2026-142144": {
+        "CVE-ID": "CVE-2026-142144",
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-142144.html"
+                ]
+            }
+        }
+    },
+    "CVE-2026-142146": {
+        "CVE-ID": "CVE-2026-142146",
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-142146.html"
+                ]
+            }
+        }
+    },
+    "CVE-2026-142145": {
+        "CVE-ID": "CVE-2026-142145",
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-142145.html"
+                ]
+            }
+        }
+    },
+    "CVE-2026-142149": {
+        "CVE-ID": "CVE-2026-142149",
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-142149.html"
+                ]
+            }
+        }
+    },
+    "CVE-2026-120375": {
+        "CVE-ID": "CVE-2026-120375",
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-120375.html"
+                ]
+            }
+        }
+    },
+    "CVE-2026-135113": {
+        "CVE-ID": "CVE-2026-135113",
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-135113.html"
+                ]
+            }
+        }
+    },
+    "CVE-2026-142147": {
+        "CVE-ID": "CVE-2026-142147",
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-142147.html"
+                ]
+            }
+        }
+    },
+    "CVE-2026-154253": {
+        "CVE-ID": "CVE-2026-154253",
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-154253.html"
+                ]
+            }
+        }
+    },
+    "CVE-2026-154254": {
+        "CVE-ID": "CVE-2026-154254",
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-154254.html"
+                ]
+            }
+        }
+    },
+    "CVE-2026-154252": {
+        "CVE-ID": "CVE-2026-154252",
+        "Official": {
+            "-": {
+                "source": [
+                    "https://www.samba.org/samba/security/CVE-2026-154252.html"
+                ]
+            }
+        }
+    },
     "CVE-2026-110538": {
         "CVE-ID": "CVE-2026-110538",
         "NVD": {
@@ -20,7 +178,7 @@
     "CVE-2026-120972": {
         "CVE-ID": "CVE-2026-120972",
         "NVD": {
-            "Descriptions": "A **missing check** of the session user during SMB reauthentication has been found in the smbd_smb2_reauth_generic_return() function in smb2_sesssetup.c of the SMB file server in the **Samba** package. This occurs because reauthentication keeps the session the first client opened and assigns that session to the user from the new login. A network attacker can open an anonymous session on the file server without an account. The victim has to connect to an SMB or HTTP server that the attacker controls. While that connection is still in progress, the attacker forwards the victim's NTLM login to the file server and submits it as a reauthentication of the session the attacker already opened, without learning the victim's password. The attacker can also do this with Kerberos login that the victim's client produces for this file server, and the attacker can submit that login in the same reauthentication. The server then treats the session as the victim, including when the victim is an administrator. The attacker can read, change, create, and delete that victim's files. When the attacker has victim's domain administrator login, the attacker can also disconnect the other clients of the file server. Those clients can connect again. The attacker cannot stop the file server.",
+            "Descriptions": "A **missing check** of the session user during SMB reauthentication has been found in the smbd_smb2_reauth_generic_return() function in smb2_sesssetup.c of the SMB file server in the **Samba** package. This occurs because reauthentication keeps the session the first client opened and assigns that session to the user from the new login. A network attacker can open an anonymous session on the file server without an account. The victim has to connect to an SMB or HTTP server that the attacker controls. While that connection is still in progress, the attacker forwards the victim's NTLM login to the file server and submits it as a reauthentication of the session the attacker already opened, without learning the victim's password. The attacker can also do this with Kerberos login that the victim client produces for this file server, and the attacker can submit that login in the same reauthentication. The server then treats the attacker's session as the victim, including when the victim is an administrator. The attacker can read, change, create, and delete that victim's files. When the attacker has victim's domain administrator login, the attacker can also disconnect the other clients of the file server. Those clients can connect again. The attacker cannot stop the file server.",
             "Cvss2_BaseScore": 0,
             "Cvss3_BaseScore": 8.3,
             "Cvss2_VectorString": "",
@@ -182,6 +340,14 @@
     },
     "CVE-2026-58221": {
         "CVE-ID": "CVE-2026-58221",
+        "NVD": {
+            "Descriptions": "A flaw was found in Samba Active Directory Domain Controller (AD DC). Improper authorization checks allow an authenticated low-privilege domain user to modify internal LDB special records through LDAP. By altering the DSDB module configuration, an attacker can bypass directory ACL enforcement on new LDAP connections and elevate privileges, potentially leading to complete domain compromise.",
+            "Cvss2_BaseScore": 0,
+            "Cvss3_BaseScore": 8.8,
+            "Cvss2_VectorString": "",
+            "Cvss3_VectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "CPEs": []
+        },
         "Official": {
             "-": {
                 "source": [
